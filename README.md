@@ -6,12 +6,14 @@ combine them with boolean operations or import STEP, STL and OBJ files.
 
 ## Material interfaces
 
-At the interface between two materials, the tetrahedra on either side
-have to agree on every triangle. rsmsh samples each edge once, meshes
-each face on its surface and uses those triangles to fill both regions.
-The two regions share the same vertices and triangles.
+rsmsh samples each edge once and triangulates each face on its surface.
+At a curved interface, both regions use the same vertices and triangles.
+The tetrahedra on opposite sides meet face to face.
 
-![The two regions are shown apart. Dashed lines connect corresponding vertices of the three shared triangles.](docs/figures/interface.svg)
+![The curved interface has 16 boundary nodes and 8 interior nodes. The same 30 triangles bound both volumes, shown apart on the right.](docs/figures/interface.svg)
+
+In this example, each region has two layers of 5 by 3 cells. Each cell
+splits into six tetrahedra. The green triangles belong to both regions.
 
 The mesh retains the material of each cell and the orientation of its
 edges and faces. You can name ports and boundaries, pair periodic faces
