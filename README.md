@@ -12,8 +12,9 @@ The tetrahedra on opposite sides meet face to face.
 
 ![The curved interface has 16 boundary nodes and 8 interior nodes. The same 30 triangles bound both volumes, shown apart on the right.](docs/figures/interface.svg)
 
-In this example, each region has two layers of 5 by 3 cells. Each cell
-splits into six tetrahedra. The green triangles belong to both regions.
+A cylindrical surface divides this block into two regions. rsmsh generated
+166 tetrahedra above the interface and 144 below it. Each green triangle
+is a face of one tetrahedron in each region.
 
 The mesh retains the material of each cell and the orientation of its
 edges and faces. You can name ports and boundaries, pair periodic faces
