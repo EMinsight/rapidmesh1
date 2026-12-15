@@ -146,7 +146,6 @@ size, gaps between solids, degenerate faces.
 
 ## License
 
-Dual licensed: GNU Affero General Public License v3.0, or a commercial
-license for use in proprietary products and services without the AGPL
-obligations (contact [milanrother.com/consulting](https://milanrother.com/consulting/)).
-Versions up to 0.6.0 were published under the MIT license.
+The library is available under the GNU Affero General Public License v3.0
+or a commercial license. Contact [Milan Rother](mailto:info@milanrother.com)
+for commercial licensing. Versions up to 0.6.0 used the MIT license.

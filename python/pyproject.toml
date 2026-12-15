@@ -36,8 +36,7 @@ dependencies = [
 viewer = ["pywebview>=4.0"]
 
 [project.urls]
-Homepage = "https://mesh.rapidpassives.org"
-Repository = "https://github.com/milanofthe/rapidmesh"
+Repository = "https://github.com/milanofthe/rsmsh"
 
 [tool.maturin]
 features = ["pyo3/extension-module"]
